@@ -1,0 +1,12 @@
+Test images for on-device QA (androidTest only, not shipped in the app).
+Source: Wikimedia Commons. Downscaled to 1280 px width by the Commons thumbnail service.
+
+pen.jpg: CC BY-SA 3.0 | Augustus Binu : flickr | https://commons.wikimedia.org/wiki/File:Ballpoint_Pen_DS.jpg
+bottle.jpg: CC0 | Jiafei Slay Queen | https://commons.wikimedia.org/wiki/File:Bottle_of_Water.jpg
+phone.jpg: CC0 | Skitterphoto | https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg
+book.jpg: CC BY-SA 3.0 | Dr. Marcus Gossler | https://commons.wikimedia.org/wiki/File:Latin_dictionary.jpg
+chair.jpg: CC BY-SA 4.0 | Basile Morin | https://commons.wikimedia.org/wiki/File:Wooden_table_and_chairs_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg
+laptop.jpg: CC0 | Norbert Levajsics levajsics | https://commons.wikimedia.org/wiki/File:Laptop_on_a_neat_desk_(Unsplash).jpg
+panel.jpg: Public domain | W.carter | https://commons.wikimedia.org/wiki/File:Distribution_board_and_wall_in_workshop.jpg
+panel2.jpg: CC BY-SA 4.0 | W.carter | https://commons.wikimedia.org/wiki/File:Old_distribution_board_in_workshop.jpg
+multi.jpg: CC BY-SA 2.0 | Enoch Leung | https://commons.wikimedia.org/wiki/File:Computer_mouse_laptop_and_phone_on_a_desk.jpg

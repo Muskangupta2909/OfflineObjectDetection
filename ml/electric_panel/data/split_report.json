@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "images": 208,
+  "scenes_by_category": {
+    "wall_only_scene": 208
+  },
+  "boxes": {
+    "electric_panel": 0,
+    "wall": 221
+  },
+  "images_with_both_classes": 0,
+  "full_frame_wall_boxes": 23,
+  "splits": {
+    "train": {
+      "images": 146,
+      "scenes": 146,
+      "electric_panel_boxes": 0,
+      "wall_boxes": 152,
+      "images_with_panel": 0,
+      "images_with_wall": 146,
+      "background_images": 0
+    },
+    "val": {
+      "images": 42,
+      "scenes": 42,
+      "electric_panel_boxes": 0,
+      "wall_boxes": 47,
+      "images_with_panel": 0,
+      "images_with_wall": 42,
+      "background_images": 0
+    },
+    "test": {
+      "images": 20,
+      "scenes": 20,
+      "electric_panel_boxes": 0,
+      "wall_boxes": 22,
+      "images_with_panel": 0,
+      "images_with_wall": 20,
+      "background_images": 0
+    }
+  },
+  "warnings": [
+    "only 208 images; initial target is about 450-500",
+    "only 0 images contain 'electric_panel'; aim for 150+ per class",
+    "only 0 images contain both classes; include more panels mounted on walls"
+  ]
+}

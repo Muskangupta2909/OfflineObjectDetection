@@ -1,0 +1,7 @@
+path: C:/Users/muska/AndroidStudioProjects/OfflineObjectDetection/ml/electric_panel/data
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: electric_panel
+  1: wall

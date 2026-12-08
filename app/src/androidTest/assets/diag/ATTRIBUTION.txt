@@ -1,0 +1,41 @@
+Diagnostic test images (androidTest only, not shipped, not used for training).
+
+panels/ (Wikimedia Commons):
+  panel_01.jpg: CC BY-SA 4.0 | Phiarc | https://commons.wikimedia.org/wiki/File:Mid-1960s_wooden_main_distribution_board_fuses.jpg
+  panel_02.jpg: CC BY-SA 3.0 | Dmitry G | https://commons.wikimedia.org/wiki/File:Distribution_board_in_gay_club,_right_part.JPG
+  panel_03.jpg: CC BY-SA 3.0 | Victor zmey | https://commons.wikimedia.org/wiki/File:Burned_distribution_board.JPG
+  panel_06.jpg: CC BY-SA 3.0 | Dmitry G | https://commons.wikimedia.org/wiki/File:Fuse_box_in_garage_%3D).JPG
+  panel_08.jpg: CC BY-SA 3.0 | Dmitry G | https://commons.wikimedia.org/wiki/File:Fuse_box_on_hager_components.JPG
+  panel_09.jpg: CC BY-SA 3.0 | BrokenSphere | https://commons.wikimedia.org/wiki/File:Eaton_circuit_breaker_panel_open.JPG
+  panel_10.jpg: CC BY-SA 4.0 | Repeater-reclaim | https://commons.wikimedia.org/wiki/File:Stab-Lok_circuit_breaker_panel_interior_.jpg
+  panel_12.jpg: CC BY-SA 3.0 | BrokenSphere | https://commons.wikimedia.org/wiki/File:Eaton_circuit_breaker_panel_closed.JPG
+  panel_13.jpg: CC BY 2.0 | Shixart1985 | https://commons.wikimedia.org/wiki/File:Electrical_panel_with_circuitry_visible_in_a_residential_setting_during_the_daytime.jpg
+  panel_15.jpg: Public domain | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:EFTA00002219_-_Garage_interior_with_a_concrete_floor_white_walls_and_exposed_pipes_A_gray_electrical_panel_a_large_box_and_a_broom_are_visible_near_the_wall_The_door_is_open_revealing_another_room_in_the....jpg
+  panel_17.jpg: CC0 | Pittigrilli | https://commons.wikimedia.org/wiki/File:Fuse_box_in_German_shop,_2024.jpg
+  panel_18.jpg: CC0 | Pittigrilli | https://commons.wikimedia.org/wiki/File:Fuse_box_with_installation_contactor_and_time_switching_clock_for_outdoor_illumination_in_German_shop,_2024.jpg
+  panel_20.jpg: CC0 | Pittigrilli | https://commons.wikimedia.org/wiki/File:ABB_230V_16A_fuses_in_fuse_box_in_German_shop,_2024.jpg
+  panel_21.jpg: CC BY-SA 4.0 | Canolouannes | https://commons.wikimedia.org/wiki/File:Tudienhihi.jpg
+  panel_c1.jpg: Public domain | W.carter | https://commons.wikimedia.org/wiki/File:Distribution_board_and_wall_in_workshop.jpg
+  panel_c2.jpg: CC BY-SA 4.0 | W.carter | https://commons.wikimedia.org/wiki/File:Old_distribution_board_in_workshop.jpg
+
+walls/ (COCO 2017, test split of ml/electric_panel/data):
+  S0007_coco_000000017944.jpg: Attribution License | http://farm9.staticflickr.com/8482/8187923052_2ddd9c48e9_z.jpg
+  S0008_coco_000000019793.jpg: Attribution-ShareAlike License | http://farm4.staticflickr.com/3622/3746071295_79515b4fce_z.jpg
+  S0009_coco_000000021079.jpg: Attribution-ShareAlike License | http://farm8.staticflickr.com/7320/9259475281_9b0b529beb_z.jpg
+  S0023_coco_000000060177.jpg: Attribution-ShareAlike License | http://farm6.staticflickr.com/5146/5672358300_31531edf23_z.jpg
+  S0024_coco_000000063355.jpg: Attribution License | http://farm8.staticflickr.com/7251/7033814429_8de623bcd0_z.jpg
+  S0027_coco_000000071095.jpg: Attribution License | http://farm6.staticflickr.com/5189/5622807535_27a12dce8b_z.jpg
+  S0029_coco_000000075339.jpg: Attribution License | http://farm5.staticflickr.com/4057/4350459596_3638257690_z.jpg
+  S0036_coco_000000096091.jpg: Attribution License | http://farm1.staticflickr.com/175/477349217_bb757b1f28_z.jpg
+  S0056_coco_000000166813.jpg: Attribution-ShareAlike License | http://farm4.staticflickr.com/3459/3358289559_d5ac541141_z.jpg
+  S0058_coco_000000172079.jpg: Attribution-ShareAlike License | http://farm5.staticflickr.com/4058/4355856937_a2c85313fb_z.jpg
+  S0063_coco_000000188148.jpg: Attribution-ShareAlike License | http://farm7.staticflickr.com/6228/6310669981_3f21045844_z.jpg
+  S0071_coco_000000212690.jpg: Attribution License | http://farm4.staticflickr.com/3293/3901308499_05db192ae6_z.jpg
+  S0109_coco_000000277616.jpg: Attribution-ShareAlike License | http://farm4.staticflickr.com/3014/2671401886_f3897af07f_z.jpg
+  S0140_coco_000000380191.jpg: Attribution-ShareAlike License | http://farm9.staticflickr.com/8045/8125141213_ea07aa1b7f_z.jpg
+  S0152_coco_000000416739.jpg: Attribution License | http://farm9.staticflickr.com/8094/8403970409_c5a1aec8c0_z.jpg
+  S0164_coco_000000460791.jpg: Attribution-ShareAlike License | http://farm8.staticflickr.com/7237/7275219818_15664f41ef_z.jpg
+  S0174_coco_000000484948.jpg: Attribution License | http://farm7.staticflickr.com/6077/6064934288_03859b90f3_z.jpg
+  S0189_coco_000000521200.jpg: Attribution License | http://farm2.staticflickr.com/1130/5110681256_eebd67e569_z.jpg
+  S0190_coco_000000521473.jpg: Attribution License | http://farm3.staticflickr.com/2617/4154603992_060ab036cc_z.jpg
+  S0205_coco_000000566837.jpg: Attribution-ShareAlike License | http://farm4.staticflickr.com/3015/3025272769_8742780919_z.jpg

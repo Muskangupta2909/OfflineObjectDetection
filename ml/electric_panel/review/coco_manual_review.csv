@@ -1,0 +1,311 @@
+sheet_index,file,decision,reason,reviewer
+0,coco_000000000030.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+1,coco_000000000370.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+2,coco_000000004972.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+3,coco_000000006673.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+4,coco_000000006818.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+5,coco_000000008396.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+6,coco_000000011420.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+7,coco_000000013892.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+8,coco_000000017944.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+9,coco_000000019793.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+10,coco_000000021079.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+11,coco_000000021462.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+12,coco_000000022979.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+13,coco_000000027371.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+14,coco_000000028281.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+15,coco_000000030486.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+16,coco_000000031443.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+17,coco_000000033896.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+18,coco_000000034261.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+19,coco_000000034528.jpg,reject,"collage, photo of a photo, 3D render or overexposed",visual review of contact sheet
+20,coco_000000037076.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+21,coco_000000038532.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+22,coco_000000042469.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+23,coco_000000045463.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+24,coco_000000047904.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+25,coco_000000050811.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+26,coco_000000051164.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+27,coco_000000052132.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+28,coco_000000055627.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+29,coco_000000056137.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+30,coco_000000057427.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+31,coco_000000060177.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+32,coco_000000063355.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+33,coco_000000065380.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+34,coco_000000065484.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+35,coco_000000068866.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+36,coco_000000069625.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+37,coco_000000070487.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+38,coco_000000071095.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+39,coco_000000072955.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+40,coco_000000073738.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+41,coco_000000075339.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+42,coco_000000077467.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+43,coco_000000078803.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+44,coco_000000079651.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+45,coco_000000083368.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+46,coco_000000085728.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+47,coco_000000087761.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+48,coco_000000091276.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+49,coco_000000093000.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+50,coco_000000094954.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+51,coco_000000096091.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+52,coco_000000096808.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+53,coco_000000096975.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+54,coco_000000099065.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+55,coco_000000100166.jpg,reject,wall only a thin/ambiguous sliver,visual review of contact sheet
+56,coco_000000101660.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+57,coco_000000105110.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+58,coco_000000113701.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+59,coco_000000114421.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+60,coco_000000117262.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+61,coco_000000119360.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+62,coco_000000122934.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+63,coco_000000123053.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+64,coco_000000128838.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+65,coco_000000129553.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+66,coco_000000132781.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+67,coco_000000134240.jpg,reject,wall only a thin/ambiguous sliver,visual review of contact sheet
+68,coco_000000135117.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+69,coco_000000143040.jpg,reject,"collage, photo of a photo, 3D render or overexposed",visual review of contact sheet
+70,coco_000000146627.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+71,coco_000000151375.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+72,coco_000000151704.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+73,coco_000000151830.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+74,coco_000000152759.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+75,coco_000000155269.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+76,coco_000000156039.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+77,coco_000000156125.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+78,coco_000000158344.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+79,coco_000000159662.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+80,coco_000000161348.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+81,coco_000000161603.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+82,coco_000000166653.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+83,coco_000000166813.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+84,coco_000000169262.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+85,coco_000000172079.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+86,coco_000000172226.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+87,coco_000000175191.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+88,coco_000000177950.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+89,coco_000000181643.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+90,coco_000000184109.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+91,coco_000000185632.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+92,coco_000000186641.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+93,coco_000000187795.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+94,coco_000000188148.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+95,coco_000000189095.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+96,coco_000000193720.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+97,coco_000000194097.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+98,coco_000000194208.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+99,coco_000000195058.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+100,coco_000000195163.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+101,coco_000000199055.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+102,coco_000000205614.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+103,coco_000000207779.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+104,coco_000000208050.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+105,coco_000000208778.jpg,reject,"collage, photo of a photo, 3D render or overexposed",visual review of contact sheet
+106,coco_000000209299.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+107,coco_000000211436.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+108,coco_000000212690.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+109,coco_000000214655.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+110,coco_000000215709.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+111,coco_000000217823.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+112,coco_000000220453.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+113,coco_000000222006.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+114,coco_000000222295.jpg,reject,"collage, photo of a photo, 3D render or overexposed",visual review of contact sheet
+115,coco_000000223094.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+116,coco_000000224155.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+117,coco_000000224358.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+118,coco_000000226267.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+119,coco_000000228861.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+120,coco_000000229131.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+121,coco_000000230548.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+122,coco_000000230995.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+123,coco_000000232863.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+124,coco_000000233370.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+125,coco_000000233614.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+126,coco_000000233872.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+127,coco_000000233877.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+128,coco_000000234643.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+129,coco_000000237911.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+130,coco_000000237941.jpg,reject,wall only a thin/ambiguous sliver,visual review of contact sheet
+131,coco_000000238080.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+132,coco_000000238623.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+133,coco_000000241483.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+134,coco_000000243280.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+135,coco_000000243773.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+136,coco_000000245683.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+137,coco_000000248227.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+138,coco_000000249372.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+139,coco_000000253691.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+140,coco_000000253883.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+141,coco_000000253962.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+142,coco_000000254237.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+143,coco_000000255998.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+144,coco_000000256400.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+145,coco_000000256806.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+146,coco_000000257327.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+147,coco_000000261061.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+148,coco_000000263138.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+149,coco_000000264699.jpg,reject,"collage, photo of a photo, 3D render or overexposed",visual review of contact sheet
+150,coco_000000264959.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+151,coco_000000265108.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+152,coco_000000266461.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+153,coco_000000270035.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+154,coco_000000272097.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+155,coco_000000274724.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+156,coco_000000275111.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+157,coco_000000277616.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+158,coco_000000284170.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+159,coco_000000286033.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+160,coco_000000286912.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+161,coco_000000287213.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+162,coco_000000287854.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+163,coco_000000288504.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+164,coco_000000289698.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+165,coco_000000290485.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+166,coco_000000291206.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+167,coco_000000291962.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+168,coco_000000293244.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+169,coco_000000297667.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+170,coco_000000303002.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+171,coco_000000304295.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+172,coco_000000305348.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+173,coco_000000307474.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+174,coco_000000308086.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+175,coco_000000308892.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+176,coco_000000309160.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+177,coco_000000309382.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+178,coco_000000309797.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+179,coco_000000313263.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+180,coco_000000323583.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+181,coco_000000330265.jpg,reject,"collage, photo of a photo, 3D render or overexposed",visual review of contact sheet
+182,coco_000000332537.jpg,reject,"collage, photo of a photo, 3D render or overexposed",visual review of contact sheet
+183,coco_000000333303.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+184,coco_000000334220.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+185,coco_000000335532.jpg,reject,wall only a thin/ambiguous sliver,visual review of contact sheet
+186,coco_000000335624.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+187,coco_000000335929.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+188,coco_000000336469.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+189,coco_000000337984.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+190,coco_000000338321.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+191,coco_000000341041.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+192,coco_000000341397.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+193,coco_000000342335.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+194,coco_000000344361.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+195,coco_000000345960.jpg,reject,wall only a thin/ambiguous sliver,visual review of contact sheet
+196,coco_000000352497.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+197,coco_000000357013.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+198,coco_000000357356.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+199,coco_000000359399.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+200,coco_000000362567.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+201,coco_000000364484.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+202,coco_000000364917.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+203,coco_000000365267.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+204,coco_000000366009.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+205,coco_000000367242.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+206,coco_000000368284.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+207,coco_000000369642.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+208,coco_000000370996.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+209,coco_000000371977.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+210,coco_000000380191.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+211,coco_000000383461.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+212,coco_000000383676.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+213,coco_000000385669.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+214,coco_000000393508.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+215,coco_000000393608.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+216,coco_000000398073.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+217,coco_000000398489.jpg,reject,wall only a thin/ambiguous sliver,visual review of contact sheet
+218,coco_000000398808.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+219,coco_000000402720.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+220,coco_000000409316.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+221,coco_000000411953.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+222,coco_000000413290.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+223,coco_000000414948.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+224,coco_000000415151.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+225,coco_000000416641.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+226,coco_000000416739.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+227,coco_000000417716.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+228,coco_000000423508.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+229,coco_000000424683.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+230,coco_000000424959.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+231,coco_000000427005.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+232,coco_000000429802.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+233,coco_000000434291.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+234,coco_000000434297.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+235,coco_000000441095.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+236,coco_000000443129.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+237,coco_000000443136.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+238,coco_000000446935.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+239,coco_000000451352.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+240,coco_000000451872.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+241,coco_000000452013.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+242,coco_000000455300.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+243,coco_000000458622.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+244,coco_000000459721.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+245,coco_000000460791.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+246,coco_000000461993.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+247,coco_000000462984.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+248,coco_000000463611.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+249,coco_000000463670.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+250,coco_000000464831.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+251,coco_000000464937.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+252,coco_000000467675.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+253,coco_000000468241.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+254,coco_000000471073.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+255,coco_000000472704.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+256,coco_000000473337.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+257,coco_000000473516.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+258,coco_000000483048.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+259,coco_000000484948.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+260,coco_000000486034.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+261,coco_000000491904.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+262,coco_000000493048.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+263,coco_000000493717.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+264,coco_000000494771.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+265,coco_000000495134.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+266,coco_000000499155.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+267,coco_000000499237.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+268,coco_000000501742.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+269,coco_000000504070.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+270,coco_000000504103.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+271,coco_000000507871.jpg,reject,too dark or blurry to verify,visual review of contact sheet
+272,coco_000000510707.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+273,coco_000000514083.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+274,coco_000000515249.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+275,coco_000000518179.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+276,coco_000000518573.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+277,coco_000000520546.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+278,coco_000000521200.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+279,coco_000000521473.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+280,coco_000000522702.jpg,reject,"not a wall: fence, gate, railing or wooden post",visual review of contact sheet
+281,coco_000000523297.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+282,coco_000000523780.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+283,coco_000000529238.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+284,coco_000000534292.jpg,reject,"collage, photo of a photo, 3D render or overexposed",visual review of contact sheet
+285,coco_000000534300.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+286,coco_000000534521.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+287,coco_000000541408.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+288,coco_000000548545.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+289,coco_000000552295.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+290,coco_000000552672.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+291,coco_000000553668.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+292,coco_000000553878.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+293,coco_000000554098.jpg,reject,"not a wall: rock, zoo enclosure or natural rock face",visual review of contact sheet
+294,coco_000000556986.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+295,coco_000000558083.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+296,coco_000000558599.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+297,coco_000000559449.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+298,coco_000000560566.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+299,coco_000000561208.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+300,coco_000000561302.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+301,coco_000000562090.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+302,coco_000000562507.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+303,coco_000000566837.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+304,coco_000000568068.jpg,reject,"not a wall: sports/stage/exhibition backdrop, banner or billboard",visual review of contact sheet
+305,coco_000000568187.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+306,coco_000000569839.jpg,reject,"box covers mainly non-wall content (objects, floor, crowd, glass, several regions)",visual review of contact sheet
+307,coco_000000570316.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+308,coco_000000571584.jpg,accept,box mainly covers a real wall surface,visual review of contact sheet
+309,coco_000000580149.jpg,reject,too dark or blurry to verify,visual review of contact sheet
