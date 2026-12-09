@@ -17,6 +17,9 @@ object AppRoutes {
     /** Image Detection route; [pickOnOpen] opens the Photo Picker straight away. */
     fun imageDetection(pickOnOpen: Boolean): String = "image?$IMAGE_DETECTION_PICK_ARG=$pickOnOpen"
 
+    /** Six-side 3D Object Scanner (capture, review and result steps inside one route). */
+    const val SCANNER_3D = "scanner3d"
+
     const val SCAN_ID_ARG = "scanId"
     const val SCAN_DETAIL = "scan/{$SCAN_ID_ARG}"
 

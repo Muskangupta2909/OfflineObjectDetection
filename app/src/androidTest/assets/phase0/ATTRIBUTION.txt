@@ -1,0 +1,1 @@
+u2netp converted from rembg u2netp.onnx (MD5 8e83ca70e441ab06c318d82300c84806), Apache-2.0 (U-2-Net, Qin et al. 2020; https://github.com/xuebinqin/U-2-Net). Phase 0 test asset only, not shipped.

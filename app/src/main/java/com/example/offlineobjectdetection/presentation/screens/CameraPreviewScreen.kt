@@ -59,6 +59,7 @@ import com.example.offlineobjectdetection.presentation.viewmodel.CameraError
 import com.example.offlineobjectdetection.presentation.viewmodel.CameraPreviewUiState
 import com.example.offlineobjectdetection.presentation.viewmodel.CameraPreviewViewModel
 import com.example.offlineobjectdetection.presentation.viewmodel.LiveDetectionViewModel
+import com.example.offlineobjectdetection.ui.theme.ElectricBlue
 import com.example.offlineobjectdetection.ui.theme.OfflineObjectDetectionTheme
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.awaitCancellation
@@ -338,7 +339,7 @@ private fun CameraControls(
             enabled = canCapture,
             shape = CircleShape,
             color = if (canCapture) Color.White else Color.White.copy(alpha = 0.4f),
-            border = BorderStroke(4.dp, Color.White.copy(alpha = 0.6f)),
+            border = BorderStroke(5.dp, if (canCapture) ElectricBlue else ElectricBlue.copy(alpha = 0.4f)),
             modifier = Modifier
                 .size(72.dp)
                 .semantics { contentDescription = captureDescription },

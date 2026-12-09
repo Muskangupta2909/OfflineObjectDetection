@@ -37,10 +37,22 @@ import com.example.offlineobjectdetection.presentation.screens.HomeScreen
 import com.example.offlineobjectdetection.presentation.screens.ImageDetectionScreen
 import com.example.offlineobjectdetection.presentation.screens.ScanDetailScreen
 import com.example.offlineobjectdetection.presentation.screens.SettingsScreen
+import com.example.offlineobjectdetection.presentation.screens.ThreeDScannerScreen
 import com.example.offlineobjectdetection.presentation.viewmodel.ScanHistoryViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.offlineobjectdetection.ui.theme.Navy900
+import com.example.offlineobjectdetection.ui.theme.PrimaryBlue
+import com.example.offlineobjectdetection.ui.theme.TextPrimary
+import com.example.offlineobjectdetection.ui.theme.TextSecondary
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.NavigationRailItemDefaults
+import androidx.compose.ui.graphics.Color
 
 /** Above this width, a navigation rail replaces the bottom bar (tablets, landscape). */
 private val RailBreakpoint = 600.dp
@@ -80,6 +92,11 @@ fun AppNavHost(
                     navController = navController,
                     startDestination = AppRoutes.HOME,
                     modifier = Modifier.weight(1f).fillMaxHeight(),
+                    // Smooth, subtle transitions between screens.
+                    enterTransition = { fadeIn(tween(220)) + scaleIn(tween(220), initialScale = 0.98f) },
+                    exitTransition = { fadeOut(tween(160)) },
+                    popEnterTransition = { fadeIn(tween(220)) },
+                    popExitTransition = { fadeOut(tween(160)) + scaleOut(tween(160), targetScale = 0.98f) },
                 ) {
                     composable(AppRoutes.HOME) {
                         val historyViewModel: ScanHistoryViewModel = viewModel(factory = ScanHistoryViewModel.Factory)
@@ -89,6 +106,7 @@ fun AppNavHost(
                             onChooseImage = { navController.navigate(AppRoutes.imageDetection(pickOnOpen = true)) },
                             onOpenSettings = { navController.navigateToTopLevel(AppRoutes.SETTINGS) },
                             onOpenHistory = { navController.navigateToTopLevel(AppRoutes.HISTORY) },
+                            onOpen3DScanner = { navController.navigate(AppRoutes.SCANNER_3D) },
                             recentScans = recentScans,
                             onOpenScan = { navController.navigate(AppRoutes.scanDetail(it)) },
                         )
@@ -115,6 +133,14 @@ fun AppNavHost(
                     }
                     composable(AppRoutes.SETTINGS) {
                         SettingsScreen()
+                    }
+                    composable(AppRoutes.SCANNER_3D) {
+                        // Six-side scanner: capture → review → result, with its own session
+                        // folder and camera binding (no detection model).
+                        ThreeDScannerScreen(
+                            onBack = { navController.popBackStack() },
+                            onHome = { navController.popBackStack(AppRoutes.HOME, inclusive = false) },
+                        )
                     }
                     composable(
                         route = AppRoutes.IMAGE_DETECTION,
@@ -149,6 +175,13 @@ private fun AppBottomBar(
                 onClick = { onSelect(destination) },
                 icon = { Icon(painterResource(destination.icon), contentDescription = null) },
                 label = { Text(label) },
+                colors = NavigationBarItemDefaults.colors(
+                    selectedIconColor = Color.White,
+                    selectedTextColor = TextPrimary,
+                    indicatorColor = PrimaryBlue,
+                    unselectedIconColor = TextSecondary,
+                    unselectedTextColor = TextSecondary,
+                ),
             )
         }
     }
@@ -168,6 +201,13 @@ private fun AppNavigationRail(
                 onClick = { onSelect(destination) },
                 icon = { Icon(painterResource(destination.icon), contentDescription = null) },
                 label = { Text(label) },
+                colors = NavigationRailItemDefaults.colors(
+                    selectedIconColor = Color.White,
+                    selectedTextColor = TextPrimary,
+                    indicatorColor = PrimaryBlue,
+                    unselectedIconColor = TextSecondary,
+                    unselectedTextColor = TextSecondary,
+                ),
             )
         }
     }

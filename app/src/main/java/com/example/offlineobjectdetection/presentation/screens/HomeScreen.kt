@@ -31,25 +31,27 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.offlineobjectdetection.R
 import com.example.offlineobjectdetection.data.model.ScanHistoryItem
+import com.example.offlineobjectdetection.presentation.components.CompactFeatureCard
 import com.example.offlineobjectdetection.presentation.components.EmptyStateCard
 import com.example.offlineobjectdetection.presentation.components.FeatureCard
 import com.example.offlineobjectdetection.presentation.components.GradientIconBadge
 import com.example.offlineobjectdetection.presentation.components.ScanHistoryRow
 import com.example.offlineobjectdetection.presentation.components.SectionHeader
 import com.example.offlineobjectdetection.presentation.components.StatusChip
-import com.example.offlineobjectdetection.ui.theme.AccentBlue
-import com.example.offlineobjectdetection.ui.theme.AccentCyan
-import com.example.offlineobjectdetection.ui.theme.AccentViolet
+import com.example.offlineobjectdetection.ui.theme.LiveDetectionGradient
 import com.example.offlineobjectdetection.ui.theme.OfflineObjectDetectionTheme
+import com.example.offlineobjectdetection.ui.theme.PhotoDetectionGradient
+import com.example.offlineobjectdetection.ui.theme.Scanner3DGradient
 
-/** Width above which the two feature cards are shown side by side. */
-private val TwoColumnBreakpoint = 600.dp
+/** Width above which the three feature cards are shown side by side. */
+private val ThreeColumnBreakpoint = 840.dp
 
 /** Content stays readable on tablets and in landscape. */
 private val MaxContentWidth = 840.dp
 
 /**
- * Home screen: header, entry points to live and image detection, and recent scans.
+ * Home dashboard: header, entry points to Live Detection, Photo Detection and the 3D Object
+ * Scanner, and recent scans.
  *
  * Stateless: data and navigation are passed in. Recent scans come from the saved scan
  * history; with none saved, an empty state is shown (never placeholder records).
@@ -61,6 +63,7 @@ fun HomeScreen(
     onOpenSettings: () -> Unit,
     onOpenHistory: () -> Unit,
     modifier: Modifier = Modifier,
+    onOpen3DScanner: () -> Unit = {},
     /** Most recent saved scans; `null` while loading. */
     recentScans: List<ScanHistoryItem>? = emptyList(),
     onOpenScan: (Long) -> Unit = {},
@@ -77,7 +80,7 @@ fun HomeScreen(
                 .fillMaxWidth()
                 .padding(horizontal = 20.dp, vertical = 16.dp),
         ) {
-            val twoColumns = maxWidth >= TwoColumnBreakpoint
+            val threeColumns = maxWidth >= ThreeColumnBreakpoint
             Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
                 HomeHeader(onOpenSettings = onOpenSettings)
 
@@ -94,23 +97,13 @@ fun HomeScreen(
                         description = stringResource(R.string.home_live_description),
                         actionText = stringResource(R.string.home_live_action),
                         onAction = onOpenCamera,
-                        accentColors = listOf(AccentBlue, AccentCyan),
-                        modifier = cardModifier,
-                    )
-                }
-                val imageCard: @Composable (Modifier) -> Unit = { cardModifier ->
-                    FeatureCard(
-                        icon = R.drawable.ic_image,
-                        title = stringResource(R.string.home_image_title),
-                        description = stringResource(R.string.home_image_description),
-                        actionText = stringResource(R.string.home_image_action),
-                        onAction = onChooseImage,
-                        accentColors = listOf(AccentViolet, AccentBlue),
+                        accentColors = LiveDetectionGradient,
                         modifier = cardModifier,
                     )
                 }
 
-                if (twoColumns) {
+                if (threeColumns) {
+                    // Wide screens: three equal feature cards.
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -118,11 +111,51 @@ fun HomeScreen(
                         horizontalArrangement = Arrangement.spacedBy(16.dp),
                     ) {
                         liveCard(Modifier.weight(1f).fillMaxHeight())
-                        imageCard(Modifier.weight(1f).fillMaxHeight())
+                        FeatureCard(
+                            icon = R.drawable.ic_image,
+                            title = stringResource(R.string.home_image_title),
+                            description = stringResource(R.string.home_image_description),
+                            actionText = stringResource(R.string.home_image_action),
+                            onAction = onChooseImage,
+                            accentColors = PhotoDetectionGradient,
+                            modifier = Modifier.weight(1f).fillMaxHeight(),
+                        )
+                        FeatureCard(
+                            icon = R.drawable.ic_cube,
+                            title = stringResource(R.string.home_3d_title),
+                            description = stringResource(R.string.home_3d_description),
+                            actionText = stringResource(R.string.home_3d_action),
+                            onAction = onOpen3DScanner,
+                            accentColors = Scanner3DGradient,
+                            modifier = Modifier.weight(1f).fillMaxHeight(),
+                        )
                     }
                 } else {
+                    // Phones: Live Detection as the hero card, the other two as compact tiles.
                     liveCard(Modifier.fillMaxWidth())
-                    imageCard(Modifier.fillMaxWidth())
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(IntrinsicSize.Max),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    ) {
+                        CompactFeatureCard(
+                            icon = R.drawable.ic_image,
+                            title = stringResource(R.string.home_image_title),
+                            description = stringResource(R.string.home_image_description),
+                            onClick = onChooseImage,
+                            accentColors = PhotoDetectionGradient,
+                            modifier = Modifier.weight(1f).fillMaxHeight(),
+                        )
+                        CompactFeatureCard(
+                            icon = R.drawable.ic_cube,
+                            title = stringResource(R.string.home_3d_title),
+                            description = stringResource(R.string.home_3d_description),
+                            onClick = onOpen3DScanner,
+                            accentColors = Scanner3DGradient,
+                            modifier = Modifier.weight(1f).fillMaxHeight(),
+                        )
+                    }
                 }
 
                 RecentScansSection(

@@ -4,6 +4,9 @@ import androidx.annotation.DrawableRes
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Row
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -87,6 +90,54 @@ fun FeatureCard(
             Spacer(Modifier.size(8.dp))
             Text(text = actionText)
         }
+    }
+}
+
+/**
+ * A compact, fully clickable feature tile: gradient icon badge, title, one-line description
+ * and an arrow. Used for secondary home features next to the hero card.
+ */
+@Composable
+fun CompactFeatureCard(
+    @DrawableRes icon: Int,
+    title: String,
+    description: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    accentColors: List<Color> = listOf(AccentBlue, AccentCyan),
+) {
+    Column(
+        modifier = modifier
+            .clip(CardShape)
+            .background(CardGradient)
+            .border(1.dp, Navy600.copy(alpha = 0.6f), CardShape)
+            .clickable(onClick = onClick, role = Role.Button)
+            .padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            GradientIconBadge(icon = icon, size = 44.dp, colors = accentColors)
+            Spacer(Modifier.weight(1f))
+            Icon(
+                painter = painterResource(R.drawable.ic_chevron_right),
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Text(
+            text = title,
+            style = MaterialTheme.typography.titleMedium,
+            color = MaterialTheme.colorScheme.onSurface,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+        Text(
+            text = description,
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            maxLines = 3,
+            overflow = TextOverflow.Ellipsis,
+        )
     }
 }
 
