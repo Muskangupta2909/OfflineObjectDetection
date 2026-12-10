@@ -1,0 +1,10 @@
+u2netp_float16.tflite - object segmentation model used by the 3D Object Scanner (runs on device).
+
+Model: U^2-Net (small variant "u2netp"), Qin, Zhang, Huang, Dehghan, Zaiane, Jagersand,
+"U^2-Net: Going Deeper with Nested U-Structure for Salient Object Detection", Pattern Recognition 2020.
+Source: https://github.com/xuebinqin/U-2-Net  (Apache License 2.0)
+Weights: rembg u2netp.onnx (MD5 8e83ca70e441ab06c318d82300c84806), https://github.com/danielgatis/rembg
+
+Converted to TFLite (float16 weights) with onnxsim (fixed 1x3x320x320 input) and onnx2tf.
+SHA-256 of this file: a7e5136001ac05a83f82e8b7d2fe1076e1ece9983d24c48b0fb4ccb7e171eeac
+Input [1,320,320,3] float32 (RGB / max, ImageNet mean/std); output 0 = d0 saliency map [1,320,320,1].
